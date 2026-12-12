@@ -80,8 +80,4 @@ The file handling and standard library patterns used in this project mirror real
 
 ---
 
-## Author
 
-**Karan Ghute**  
-Cybersecurity & Ethical Hacking Student | ITvedant, Thane  
-GitHub: [@ghutekaran-hash](https://github.com/ghutekaran-hash)
